@@ -1,0 +1,12 @@
+# Credentials and machine-local state must never be committed.
+*.dpapi
+auth.json
+selected.txt
+accounts.json
+*.local.*
+
+# Editor and test output.
+.idea/
+.vscode/
+*.log
+TestResults/
