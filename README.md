@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/codex-account-switcher-hero.png" alt="Codex Account Switcher — secure switching between multiple accounts on Windows" width="100%">
+</p>
+
 # Codex Account Switcher for Windows
 
 A small PowerShell utility for keeping multiple Codex logins and switching between them. Account names and e-mail addresses are read from the local login token and shown in the console.
